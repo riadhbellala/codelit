@@ -8,13 +8,13 @@ const config: Config = {
   ],
   theme: {
     extend: {
-      colors: {
+        colors: {
         background: "var(--background)",
         foreground: "var(--foreground)",
         border: "var(--border)",
         input: "var(--input)",
         ring: "var(--ring)",
-        primary: {
+        primary: {  
           DEFAULT: "var(--primary)",
           foreground: "var(--primary-foreground)",
         },

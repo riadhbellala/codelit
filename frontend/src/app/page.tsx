@@ -1,24 +1,17 @@
-'use client';
+import Navbar from '@/components/layout/Navbar';
+import HeroSection from '@/components/landing/HeroSection';
+import DemoSection from '@/components/landing/DemoSection';
+import PainCards from '@/components/landing/PainCards';
+import FinalCTA from '@/components/landing/FinalCTA';
 
-import { api } from '@/lib/api';
-
-export default function Home() {
-  const handleLogin = () => {
-    window.location.href = api.auth.loginUrl();
-  };
-
+export default function LandingPage() {
   return (
-    <main className="flex min-h-screen flex-col items-center justify-center p-24 bg-slate-50">
-      <div className="text-center">
-        <h1 className="text-5xl font-bold mb-4">Codelit</h1>
-        <p className="text-xl text-slate-600 mb-8">Understand any codebase, instantly</p>
-        <button
-          onClick={handleLogin}
-          className="bg-black text-white px-6 py-3 rounded-md font-medium hover:bg-slate-800 transition-colors"
-        >
-          Login with GitHub
-        </button>
-      </div>
+    <main className="min-h-screen bg-[#0A0A0F] font-sans selection:bg-[#7C6EF8]/30 selection:text-white overflow-x-hidden">
+      <Navbar />
+      <HeroSection />
+      <DemoSection />
+      <PainCards />
+      <FinalCTA />
     </main>
   );
 }
